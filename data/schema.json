@@ -1,0 +1,46 @@
+{
+  "repo": "linkedin-indeed-ai-ml-job-postings-2025",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "merged_jobs.parquet",
+      "rows": 1551,
+      "bytes": 33883,
+      "columns": [
+        {
+          "column": "link",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "company",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "location",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "time",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "scrape_date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "scrape_time",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
